@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "prepare": "husky",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "preinstall": "node indexe.cjs"
   },
   "lint-staged": {
     "*.{ts,tsx}": [
